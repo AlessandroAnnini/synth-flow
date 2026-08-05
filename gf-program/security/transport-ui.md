@@ -3,7 +3,7 @@
 **Status:** pass  
 **Feature id:** transport-ui  
 **Date:** 2026-08-05  
-**App fingerprint:** 
+**App fingerprint:** f6e679f7eac6e485215591fecfb5710b5bc8cdd015dc0c3e44fc2f77af2f032c
 
 ---
 
