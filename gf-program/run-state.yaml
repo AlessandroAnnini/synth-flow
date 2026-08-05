@@ -1,12 +1,12 @@
 version: 1
-program_state: feature_pipeline/building
+program_state: feature_pipeline/security
 active_feature: viz-defaults
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
   initial: 20
-  remaining: 20
+  remaining: 19
 git:
   root: .
   main_branch: main
@@ -16,13 +16,13 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:viz-defaults:5
+  doing: verify:viz-defaults:judge
   waiting_on_human: null
-  resume_point: build viz-defaults step 5
+  resume_point: verify viz-defaults judge
   stagnation: null
   blocked_action: null
   fail_streak: 0
-  intent: null
+  intent: verify
 features:
 - feature_id: scaffold-app
   status: live
@@ -51,7 +51,7 @@ features:
   blocked_action: ''
   fail_streak: 0
 - feature_id: viz-defaults
-  status: building
+  status: security
   name: Waveform/filter viz and starter patch
   blocked_action: ''
   fail_streak: 0
@@ -59,9 +59,9 @@ pipeline_counts:
   pending: 0
   designing: 0
   brief_review: 0
-  building: 3
+  building: 2
   verifying: 0
-  security: 0
+  security: 1
   blocked: 0
   blocked-retry: 0
   live: 3
