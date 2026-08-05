@@ -5,8 +5,8 @@ brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
-  initial: 5
-  remaining: 5
+  initial: 20
+  remaining: 19
 git:
   root: .
   main_branch: main
@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:viz-defaults:1
+  doing: build:viz-defaults:3
   waiting_on_human: null
-  resume_point: build viz-defaults step 1
+  resume_point: build viz-defaults step 3
   stagnation: null
   blocked_action: null
   fail_streak: 0
