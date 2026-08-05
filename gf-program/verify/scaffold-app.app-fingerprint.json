@@ -1,11 +1,11 @@
 {
   "app_dir": "/home/alan/Projects/synth/app",
-  "digest": "27c827cdd67a17bfc7f2b2a9a3aa5496b283da1c048290b6060fa72c1601bb0c",
+  "digest": "9681294cf88a1418283a005f1c5f58d9d385e47fe0876a48ba7263bfd892c121",
   "feature_id": "scaffold-app",
   "files": {
     ".gitignore": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
     ".oxlintrc.json": "b4d344818a1e1bf43997e4744a9153c8eef770c98b58229cd86363dabb85ded4",
-    "README.md": "fa8aac78b8be1993010b57f41000a243ecba006f6731513fe4ec91e788bf2517",
+    "README.md": "63de1783db1a3ce5621d430a94d83ef8e3128c2b0e065c057a7342f7b9bfd597",
     "components.json": "d0ada54e59710099b766eae59a1a35d31b717a6ec43d73a8814de1815ddc1749",
     "index.html": "3ab7d29b9a9c619a9279adacde28765e22689ae357107191572574242c2e66ec",
     "package.json": "c1d5bf42f2a95ba45d1b5576f631e7f1ee86823a37429e07b67323f74e397018",
@@ -26,7 +26,7 @@
     "tsconfig.app.json": "16dece39eff5cc0504ffd3590ff47770012561df446afaaa0a1f1140c6d0b49f",
     "tsconfig.json": "3f24c40e2f822c632d0448261986f1422a255dc00733640a1f7a565afb42d740",
     "tsconfig.node.json": "d366cc0827139db39c61815f22491bbfda56c654354a42ad7795143d314e45e8",
-    "vite.config.ts": "1a5a5a06ac616501c190edcf40233782f37a379abda6f4f753919c7765d5e4f8",
+    "vite.config.ts": "b670b91474fc3348a9db9f0c5190681fa6e2fd67ccdfd43a610acbccabc0998d",
     "vitest.config.ts": "5007c102b23ab19d5a494de3e9b7fb6d12e44a88a16fe76fcea74f7c19b9f6d7"
   }
 }

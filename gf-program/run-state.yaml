@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:scaffold-app:4
+  doing: build:scaffold-app:5
   waiting_on_human: null
-  resume_point: build scaffold-app step 4
+  resume_point: build scaffold-app step 5
   stagnation: null
   blocked_action: null
   fail_streak: 0

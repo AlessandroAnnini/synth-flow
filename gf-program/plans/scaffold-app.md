@@ -67,8 +67,9 @@ Verification: smoke tests for primary shell; then
 
 Verification: `complete-build-step.py --feature-id scaffold-app --step 5` exit 0.
 
-- [ ] 5.1 `app/README.md` with install/dev/test commands
-- [ ] 5.2 Lint/format clean; build (`pnpm build`) succeeds
+- [x] 5.1 `app/README.md` with install/dev/test commands
+- [x] 5.2 Lint/format clean; build (`pnpm build`) succeeds
+
 
 ---
 
