@@ -32,8 +32,8 @@ greenfield-loop/.venv/bin/python greenfield-loop/scripts/complete-build-step.py 
 
 Verification: `complete-build-step.py --feature-id scaffold-app --step 1` exit 0.
 
-- [ ] 1.1 Vite React-TS project under `app/` with pnpm, Tailwind v4, `@` alias, port 5173
-- [ ] 1.2 package.json scripts: `dev`, `build`, `lint`, `test`, `preview`
+- [x] 1.1 Vite React-TS project under `app/` with pnpm, Tailwind v4, `@` alias, port 5173
+- [x] 1.2 package.json scripts: `dev`, `build`, `lint`, `test`, `preview`
 
 ### Step 2 — Failing acceptance tests
 

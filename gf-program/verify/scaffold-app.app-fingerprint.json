@@ -1,0 +1,26 @@
+{
+  "app_dir": "/home/alan/Projects/synth/app",
+  "digest": "8703a73d88bca3932db710ba153036fff73358ef42dbbc7ba5d115f018f11e79",
+  "feature_id": "scaffold-app",
+  "files": {
+    ".gitignore": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+    ".oxlintrc.json": "b4d344818a1e1bf43997e4744a9153c8eef770c98b58229cd86363dabb85ded4",
+    "README.md": "fa8aac78b8be1993010b57f41000a243ecba006f6731513fe4ec91e788bf2517",
+    "index.html": "da9dab430e0c7b273be81b64386f87c376bb4cae87af57b0844d59cf7599c3b2",
+    "package.json": "5472badea0881cdb7e666cb089fe2f6e44ba5123ec2e5d5592502aa4f2c2ab8d",
+    "pnpm-lock.yaml": "9955655969b68748b4a0b5d3f3178b2e8cd94624c856a3221b3f9fbb235113b8",
+    "public/favicon.svg": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+    "public/icons.svg": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+    "src/App.css": "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+    "src/App.tsx": "62338c59cc9ef09796ab18a5568242661a74c75930b7bf53eaa653f4ec0a6157",
+    "src/assets/hero.png": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+    "src/assets/react.svg": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+    "src/assets/vite.svg": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+    "src/index.css": "eaf810e50a50e02e5be728524b3e6447c1d781a35534bc9529061c80fa42d56a",
+    "src/main.tsx": "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2",
+    "tsconfig.app.json": "eefb79df157a0c16869544e3ec148893ed43e44f11ebb65ade77cd3df5211c4a",
+    "tsconfig.json": "3f24c40e2f822c632d0448261986f1422a255dc00733640a1f7a565afb42d740",
+    "tsconfig.node.json": "d366cc0827139db39c61815f22491bbfda56c654354a42ad7795143d314e45e8",
+    "vite.config.ts": "1a5a5a06ac616501c190edcf40233782f37a379abda6f4f753919c7765d5e4f8"
+  }
+}

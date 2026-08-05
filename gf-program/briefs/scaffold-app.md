@@ -27,7 +27,7 @@ Numbered, testable. Build step 2 maps one test per ID.
 
 1. Given a clean checkout, when `cd app && pnpm install && pnpm test -- --run` runs, then Vitest exits 0 and at least one test asserts the app root renders "Synth Flow".
 2. Given the app is installed, when `pnpm exec tsc -b --pretty false` runs, then TypeScript compiles with exit 0.
-3. Given the app is installed, when `pnpm lint` runs, then ESLint exits 0.
+3. Given the app is installed, when `pnpm lint` runs, then the project linter (oxlint) exits 0.
 4. Given `components.json` exists, when inspecting the project, then shadcn is initialized (Tailwind v4) and at least `button` and `card` components exist under `src/components/ui/`.
 5. Given `pnpm dev` is started, when opening the app, then the page shows the product title Synth Flow and a full-viewport shell region reserved for the future patch canvas (no Tone audio init required in this feature).
 
