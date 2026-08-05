@@ -204,7 +204,7 @@ export function ParamRow({
                   isLearning
                     ? 'Move a MIDI knob (Esc to cancel)'
                     : bindKey && parsed
-                      ? `Mapped CC ${parsed.cc} — click to clear`
+                      ? `Mapped CC ${parsed.cc} - click to clear`
                       : 'MIDI Learn'
                 }
                 onClick={(e) => {

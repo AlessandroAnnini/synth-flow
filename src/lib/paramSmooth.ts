@@ -1,4 +1,4 @@
-/** ~18ms — short enough to track knobs, long enough to kill CC zipper noise. */
+/** ~18ms - short enough to track knobs, long enough to kill CC zipper noise. */
 export const PARAM_SMOOTH_SEC = 0.018
 
 export type UpdateOpts = {
@@ -6,7 +6,7 @@ export type UpdateOpts = {
   smooth?: boolean
 }
 
-/** Tone Signal/Param — value unit types vary (number | Frequency | …). */
+/** Tone Signal/Param - value unit types vary (number | Frequency | …). */
 type Rampable = {
   value: unknown
   overridden?: boolean
@@ -29,7 +29,7 @@ export function setAudioParam(
       param.rampTo(v, PARAM_SMOOTH_SEC)
       return
     } catch {
-      /* e.g. invalid ramp — hard set */
+      /* e.g. invalid ramp - hard set */
     }
   }
   param.value = v

@@ -132,7 +132,7 @@ export const isValidConnection = (
     )
     if (taken) return false
   } else if (isCvHandle(targetHandle)) {
-    // ATT cv in — only from control sources, one cable
+    // ATT cv in - only from control sources, one cable
     if (!sourceIsControl) return false
     if (targetType !== 'att') return false
     const taken = edges.some(

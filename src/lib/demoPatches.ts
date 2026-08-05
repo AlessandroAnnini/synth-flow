@@ -558,7 +558,7 @@ export const DEMO_PATCHES: DemoPatch[] = [
   {
     id: 'midi-keys',
     label: 'MIDI keyboard',
-    description: 'Playable lead — ENV amp+filter, mild vibrato; knobs stay live',
+    description: 'Playable lead - ENV amp+filter, mild vibrato; knobs stay live',
     create: midiKeyboard,
   },
   {

@@ -5,7 +5,7 @@ import { useSynthStore } from '@/stores/synthStore'
 const btn =
   'flex size-8 items-center justify-center border-b border-border bg-card text-muted-foreground transition-colors hover:bg-accent hover:text-brand last:border-b-0'
 
-/** Theme-aware zoom controls — avoids React Flow’s default white chrome. */
+/** Theme-aware zoom controls - avoids React Flow’s default white chrome. */
 export function CanvasControls() {
   const { zoomIn, zoomOut, fitView } = useReactFlow()
   const arrangeNodes = useSynthStore((s) => s.arrangeNodes)

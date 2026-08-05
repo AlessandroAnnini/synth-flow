@@ -1,5 +1,5 @@
 /**
- * Web MIDI input — notes + absolute CC, port-aware for dual controllers.
+ * Web MIDI input - notes + absolute CC, port-aware for dual controllers.
  * Best practices: secure context, user-gesture permission, sysex off,
  * note-on vel 0 = note-off, statechange hot-plug, stuck-note cleanup.
  */
@@ -84,7 +84,7 @@ export function portMessageKinds(
   if (isKb && isCtrl) return { notes: true, cc: true }
   if (isKb) return { notes: true, cc: false }
   if (isCtrl) return { notes: false, cc: true }
-  // Assigned roles exist but this port is neither — ignore
+  // Assigned roles exist but this port is neither - ignore
   if (keyboardPortId || controlPortId) {
     // If only one role set, other ports: allow the unset kind from unassigned?
     // Spec: ignore ports that aren't the assigned role when roles are set.
@@ -188,7 +188,7 @@ export async function connectMidiInputs(
   }
 }
 
-/** @deprecated test helper — prefer parseMidiBytes + dispatchParsed */
+/** @deprecated test helper - prefer parseMidiBytes + dispatchParsed */
 export function _parseMidiMessage(
   data: Uint8Array,
   handlers: {

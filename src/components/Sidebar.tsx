@@ -27,7 +27,7 @@ const sections: ModuleSection[] = [
         type: 'vco',
         label: 'VCO',
         name: 'Voltage-Controlled Oscillator',
-        description: 'Tone source — waveform, pitch, level, and pan.',
+        description: 'Tone source - waveform, pitch, level, and pan.',
       },
       {
         type: 'noise',
@@ -81,7 +81,7 @@ const sections: ModuleSection[] = [
         type: 'lfo',
         label: 'LFO',
         name: 'Low-Frequency Oscillator',
-        description: 'Slow cyclic CV — great for filter sweeps and vibrato.',
+        description: 'Slow cyclic CV - great for filter sweeps and vibrato.',
       },
       {
         type: 'att',
@@ -99,7 +99,7 @@ const sections: ModuleSection[] = [
         type: 'scope',
         label: 'SCOPE',
         name: 'Spectrum scope',
-        description: 'Passthrough FFT display — see what the signal looks like.',
+        description: 'Passthrough FFT display - see what the signal looks like.',
       },
     ],
   },

@@ -142,7 +142,7 @@ function magnitudeDbAt(c: BiquadCoeffs, freqHz: number, sampleRate: number): num
 
 /**
  * Theoretical wet-path biquad magnitude in dB (RBJ cookbook, one stage / -12 dB/oct).
- * Reuses an internal buffer — copy if you need to keep values across calls.
+ * Reuses an internal buffer - copy if you need to keep values across calls.
  */
 export function computeFilterMagnitudeDb(
   params: FilterResponseParams,

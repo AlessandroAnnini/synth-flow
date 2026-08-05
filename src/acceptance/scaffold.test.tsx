@@ -4,7 +4,12 @@ import { fileURLToPath } from 'node:url'
 import { render, screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import App from '@/App'
-import { APP_VERSION, APP_VERSION_LABEL } from '@/lib/appVersion'
+import {
+  APP_VERSION,
+  APP_VERSION_LABEL,
+  AUTHOR_URL,
+  GITHUB_REPO_URL,
+} from '@/lib/appVersion'
 
 const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -15,6 +20,10 @@ describe('scaffold-app acceptance', () => {
     expect(screen.getByTitle(`Version ${APP_VERSION}`)).toHaveTextContent(
       `v${APP_VERSION_LABEL}`,
     )
+    const author = screen.getByRole('link', { name: /Alessandro Filippo Annini website/i })
+    expect(author).toHaveAttribute('href', AUTHOR_URL)
+    const github = screen.getByRole('link', { name: /Synth Flow on GitHub/i })
+    expect(github).toHaveAttribute('href', GITHUB_REPO_URL)
     const pkg = JSON.parse(readFileSync(path.join(appRoot, 'package.json'), 'utf8')) as {
       version: string
     }

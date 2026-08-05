@@ -217,7 +217,7 @@ function targetsByModulator(
 
 /**
  * Park ENV/LFO left of the *leftmost* module they modulate (same Y).
- * One placement per modulator — fan-out (ENV→VCF+VCA) no longer overwrites
+ * One placement per modulator - fan-out (ENV→VCF+VCA) no longer overwrites
  * itself into a fight between targets.
  * Multiple mods that share a leftmost target stack downward.
  */
@@ -371,7 +371,7 @@ function clearAudioCorridors(
 
       const srcRight = src.position.x + sw.width
       const tgtLeft = tgt.position.x
-      if (tgtLeft - srcRight < GAP_X * 0.5) continue // adjacent — no middle column
+      if (tgtLeft - srcRight < GAP_X * 0.5) continue // adjacent - no middle column
 
       const spanLeft = srcRight
       const spanRight = tgtLeft
@@ -450,7 +450,7 @@ export function layoutPatch(
   })
   const resolved = resolveModulatorOverlaps(combined, controlIds, sizes)
   const cleared = clearAudioCorridors(resolved, edges, sizes)
-  // Corridor clears can nudge Y — re-flatten the audio backbone
+  // Corridor clears can nudge Y - re-flatten the audio backbone
   return alignAudioBaseline(cleared, controlIds)
 }
 

@@ -38,7 +38,7 @@ export type ToneBundle = {
 const midiToFreq = (midi: number, tuneCents: number) =>
   Tone.Frequency(midi + tuneCents / 100, 'midi').toFrequency()
 
-/** Immediate set — mod restore / mute / note pitch (no zipper smoothing). */
+/** Immediate set - mod restore / mute / note pitch (no zipper smoothing). */
 function setSignalValue(signal: { value: unknown; overridden?: boolean }, value: number) {
   signal.overridden = false
   signal.value = value
@@ -202,7 +202,7 @@ export function createToneBundle(node: SynthNode): ToneBundle {
         update: (next, opts) => {
           if (next.moduleType !== 'vca') return
           const g = next.muted ? 0 : next.gain
-          // Multiply factor — ramp when Tone exposes rampTo, else hard set
+          // Multiply factor - ramp when Tone exposes rampTo, else hard set
           setAudioParam(depth, g, { smooth: opts?.smooth, floor: 0 })
           if (ampModulated) {
             amp.gain.value = 0

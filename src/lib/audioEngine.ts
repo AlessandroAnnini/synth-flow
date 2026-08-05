@@ -54,7 +54,7 @@ export function createAudioEngine(): AudioEngine {
   let disposed = false
   let pending: { nodes: SynthNode[]; edges: SynthEdge[] } | null = null
   let lastTopologyKey: string | null = null
-  /** Tone.now() deadline — keep SCOPE live through ENV release / Trig tails. */
+  /** Tone.now() deadline - keep SCOPE live through ENV release / Trig tails. */
   let envTailUntil = 0
 
   const disposeAll = () => {
@@ -102,7 +102,7 @@ export function createAudioEngine(): AudioEngine {
     Boolean(pending && amplitudeModulatedTargets(pending.edges).size > 0)
 
   /**
-   * SCOPE follows notes/Trig — not free-running VCOs. While Play is on, oscillators
+   * SCOPE follows notes/Trig - not free-running VCOs. While Play is on, oscillators
    * still run into pre-VCA taps; we suppress that so the plot idles until a trigger.
    */
   const isSpectrumLive = () => {
@@ -179,7 +179,7 @@ export function createAudioEngine(): AudioEngine {
         }
 
         applyConnections(bundles, edges)
-        // Tone Signal.connect zeros Param destinations — re-apply knobs so MIDI/UI
+        // Tone Signal.connect zeros Param destinations - re-apply knobs so MIDI/UI
         // base values stay audible under additive CV (cutoff / vibrato / amp depth).
         for (const node of nodes) {
           bundles.get(node.id)?.update(dataFor(node))
@@ -225,7 +225,7 @@ export function createAudioEngine(): AudioEngine {
         edges: pending.edges,
       }
       if (!ready) return
-      // Smooth only the MIDI/control hot path — syncGraph catch-ups stay immediate
+      // Smooth only the MIDI/control hot path - syncGraph catch-ups stay immediate
       bundles.get(nodeId)?.update(merged, { smooth: true })
     },
 

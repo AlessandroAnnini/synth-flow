@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
-import { AudioWaveform } from 'lucide-react'
+import { AudioWaveform, Globe } from 'lucide-react'
+import { GitHubIcon } from '@/components/GitHubIcon'
 import { PatchCanvas } from '@/components/PatchCanvas'
 import { Sidebar } from '@/components/Sidebar'
 import { ThemeSelect } from '@/components/ThemeSelect'
@@ -7,7 +8,14 @@ import { Transport } from '@/components/Transport'
 import { useAudioEngine } from '@/hooks/useAudioEngine'
 import { usePerformanceInput } from '@/hooks/usePerformanceInput'
 import { isTypingTarget } from '@/lib/computerKeyboard'
-import { APP_VERSION, APP_VERSION_LABEL } from '@/lib/appVersion'
+import {
+  APP_VERSION,
+  APP_VERSION_LABEL,
+  AUTHOR_NAME,
+  AUTHOR_URL,
+  GITHUB_REPO_URL,
+  HEADER_ICON_LINK_CLASS,
+} from '@/lib/appVersion'
 import { DEMO_PATCHES } from '@/lib/demoPatches'
 import { downloadPatch, parsePatch } from '@/lib/patchIo'
 import { createStarterPatch } from '@/lib/starterPatch'
@@ -52,7 +60,7 @@ function App() {
   })
   const loadPatch = useSynthStore((s) => s.loadPatch)
 
-  // Seed starter only after persist rehydration — never overwrite a saved patch.
+  // Seed starter only after persist rehydration - never overwrite a saved patch.
   useEffect(() => {
     const seedIfEmpty = () => {
       if (useSynthStore.getState().nodes.length > 0) return
@@ -90,10 +98,32 @@ function App() {
             v{APP_VERSION_LABEL}
           </span>
         </div>
-        <div className="flex min-w-0 items-center gap-3">
+        <div className="flex min-w-0 items-center gap-2 sm:gap-3">
           <span className="hidden text-xs text-muted-foreground sm:inline">
             {ready ? 'Audio ready' : 'Audio idle'} · A–J keys · MIDI Learn on sliders
           </span>
+          <div className="flex items-center gap-1.5">
+            <a
+              href={AUTHOR_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={AUTHOR_NAME}
+              aria-label={`${AUTHOR_NAME} website`}
+              className={HEADER_ICON_LINK_CLASS}
+            >
+              <Globe className="size-3.5" strokeWidth={2} aria-hidden />
+            </a>
+            <a
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="GitHub repository"
+              aria-label="Synth Flow on GitHub"
+              className={HEADER_ICON_LINK_CLASS}
+            >
+              <GitHubIcon className="size-3.5" />
+            </a>
+          </div>
           <ThemeSelect />
         </div>
       </header>

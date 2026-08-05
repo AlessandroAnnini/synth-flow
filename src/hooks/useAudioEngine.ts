@@ -32,7 +32,7 @@ export function useAudioEngine() {
 
   const ensureAudio = useCallback(async () => {
     const engine = getEngine(engineRef)
-    // After Stop, ready stays true but transport is off — restart if needed
+    // After Stop, ready stays true but transport is off - restart if needed
     if (!engine.isPlaying()) {
       await engine.setTransport(true)
       setReady(true)

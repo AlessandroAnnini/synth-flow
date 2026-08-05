@@ -2,7 +2,7 @@ import type { ReactElement } from 'react'
 import { cn } from '@/lib/utils'
 import type { ModuleType } from '@/types'
 
-/** Subtle tint per module family — matches port / cable colors. */
+/** Subtle tint per module family - matches port / cable colors. */
 const TINT: Record<ModuleType, string> = {
   vco: 'text-brand',
   vcf: 'text-amber-400',
@@ -29,7 +29,7 @@ const svgProps = {
   'aria-hidden': true as const,
 }
 
-/** VCO — audio oscillator (sawtooth, classic osc glyph). */
+/** VCO - audio oscillator (sawtooth, classic osc glyph). */
 function VcoIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -38,7 +38,7 @@ function VcoIcon({ className }: IconProps) {
   )
 }
 
-/** VCF — low-pass frequency response. */
+/** VCF - low-pass frequency response. */
 function VcfIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -48,7 +48,7 @@ function VcfIcon({ className }: IconProps) {
   )
 }
 
-/** VCA — amplifier / attenuator (diamond = Patch & Tweak CV/audio modifier). */
+/** VCA - amplifier / attenuator (diamond = Patch & Tweak CV/audio modifier). */
 function VcaIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -58,7 +58,7 @@ function VcaIcon({ className }: IconProps) {
   )
 }
 
-/** ENV — ADSR contour. */
+/** ENV - ADSR contour. */
 function EnvIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -67,7 +67,7 @@ function EnvIcon({ className }: IconProps) {
   )
 }
 
-/** LFO — bipolar sine with zero reference. */
+/** LFO - bipolar sine with zero reference. */
 function LfoIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -77,7 +77,7 @@ function LfoIcon({ className }: IconProps) {
   )
 }
 
-/** SCOPE — spectrum / analyzer bars. */
+/** SCOPE - spectrum / analyzer bars. */
 function ScopeIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -90,7 +90,7 @@ function ScopeIcon({ className }: IconProps) {
   )
 }
 
-/** OUT — speaker / destination. */
+/** OUT - speaker / destination. */
 function OutIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -100,7 +100,7 @@ function OutIcon({ className }: IconProps) {
   )
 }
 
-/** MIX — two channels into one. */
+/** MIX - two channels into one. */
 function MixIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -111,7 +111,7 @@ function MixIcon({ className }: IconProps) {
   )
 }
 
-/** NOISE — scattered grain. */
+/** NOISE - scattered grain. */
 function NoiseIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
@@ -128,7 +128,7 @@ function NoiseIcon({ className }: IconProps) {
   )
 }
 
-/** ATT — bipolar attenuverter (±). */
+/** ATT - bipolar attenuverter (±). */
 function AttIcon({ className }: IconProps) {
   return (
     <svg {...svgProps} className={className}>
