@@ -1,6 +1,6 @@
 version: 1
 program_state: feature_pipeline/security
-active_feature: viz-defaults
+active_feature: modules-core
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: verify:viz-defaults:judge
+  doing: verify:modules-core:judge
   waiting_on_human: null
-  resume_point: verify viz-defaults judge
+  resume_point: verify modules-core judge
   stagnation: null
   blocked_action: null
   fail_streak: 0
@@ -41,7 +41,7 @@ features:
   blocked_action: ''
   fail_streak: 0
 - feature_id: modules-core
-  status: building
+  status: security
   name: Core modules VCO VCF VCA ENV
   blocked_action: ''
   fail_streak: 0
@@ -51,19 +51,20 @@ features:
   blocked_action: ''
   fail_streak: 0
 - feature_id: viz-defaults
-  status: security
+  status: live
   name: Waveform/filter viz and starter patch
   blocked_action: ''
   fail_streak: 0
+  git_shipped: true
 pipeline_counts:
   pending: 0
   designing: 0
   brief_review: 0
-  building: 2
+  building: 1
   verifying: 0
   security: 1
   blocked: 0
   blocked-retry: 0
-  live: 3
+  live: 4
 blocked: []
 recent_activity: []
