@@ -25,8 +25,8 @@
 
 ### Step 4 — UI surface
 
-- [ ] 4.1 Primary UI wired
-- [ ] 4.2 Tests pass; tsc/lint clean
+- [x] 4.1 Primary UI wired
+- [x] 4.2 Tests pass; tsc/lint clean
 
 ### Step 5 — Polish
 
