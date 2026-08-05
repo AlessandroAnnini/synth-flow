@@ -1,6 +1,6 @@
 version: 1
-program_state: feature_pipeline/security
-active_feature: modules-core
+program_state: feature_pipeline/designing
+active_feature: transport-ui
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
@@ -16,13 +16,13 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: verify:modules-core:judge
+  doing: design:transport-ui
   waiting_on_human: null
-  resume_point: verify modules-core judge
+  resume_point: design transport-ui brief
   stagnation: null
   blocked_action: null
   fail_streak: 0
-  intent: verify
+  intent: null
 features:
 - feature_id: scaffold-app
   status: live
@@ -41,13 +41,13 @@ features:
   blocked_action: ''
   fail_streak: 0
 - feature_id: modules-core
-  status: security
+  status: live
   name: Core modules VCO VCF VCA ENV
   blocked_action: ''
   fail_streak: 0
   git_shipped: true
 - feature_id: transport-ui
-  status: building
+  status: designing
   name: Transport and patch chrome
   blocked_action: ''
   fail_streak: 0
@@ -59,13 +59,13 @@ features:
   git_shipped: true
 pipeline_counts:
   pending: 0
-  designing: 0
+  designing: 1
   brief_review: 0
-  building: 1
+  building: 0
   verifying: 0
-  security: 1
+  security: 0
   blocked: 0
   blocked-retry: 0
-  live: 4
+  live: 5
 blocked: []
 recent_activity: []

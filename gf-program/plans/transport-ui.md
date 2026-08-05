@@ -15,8 +15,8 @@
 
 ### Step 2 — Failing acceptance tests
 
-- [ ] 2.1 Tests covering feature intent
-- [ ] 2.2 ADR test command documented
+- [x] 2.1 Tests covering feature intent
+- [x] 2.2 ADR test command documented
 
 ### Step 3 — Core
 
