@@ -1,0 +1,62 @@
+version: 1
+program_state: feature_pipeline/building
+active_feature: scaffold-app
+brief_dir: /home/alan/Projects/synth/harness
+app_dir: /home/alan/Projects/synth/app
+last_updated: '2026-08-05'
+loop:
+  initial: 8
+  remaining: 7
+git:
+  root: .
+  main_branch: main
+  develop_branch: develop
+  remote: origin
+  push: true
+  auto_commit_steps: true
+  auto_ship: true
+now:
+  doing: build:scaffold-app:1
+  waiting_on_human: null
+  resume_point: build scaffold-app step 1
+  stagnation: null
+  blocked_action: null
+  fail_streak: 0
+features:
+- feature_id: scaffold-app
+  status: building
+  name: App scaffold and product shell
+  blocked_action: ''
+  fail_streak: 0
+- feature_id: graph-store
+  status: pending
+  name: Patch graph store
+  blocked_action: ''
+- feature_id: audio-engine
+  status: pending
+  name: Tone.js audio engine bridge
+  blocked_action: ''
+- feature_id: modules-core
+  status: pending
+  name: Core modules VCO VCF VCA ENV
+  blocked_action: ''
+- feature_id: transport-ui
+  status: pending
+  name: Transport and patch chrome
+  blocked_action: ''
+- feature_id: viz-defaults
+  status: pending
+  name: Waveform/filter viz and starter patch
+  blocked_action: ''
+pipeline_counts:
+  pending: 5
+  designing: 0
+  brief_review: 0
+  building: 1
+  verifying: 0
+  security: 0
+  blocked: 0
+  blocked-retry: 0
+  live: 0
+blocked: []
+recent_activity: []

@@ -1,0 +1,19 @@
+# Seeded by greenfield-loop init-git-flow — keep the kit out of product commits
+greenfield-loop/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+node_modules/
+dist/
+*.pyc
+.DS_Store
+
+# Harness locks are session-local
+gf-program/locks/
+

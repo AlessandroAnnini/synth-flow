@@ -1,0 +1,51 @@
+---
+Greenfield Loop
+---
+stateDiagram-v2
+  direction LR
+  classDef s_default fill:white,color:black
+  classDef s_inactive fill:white,color:black
+  classDef s_parallel color:black,fill:white
+  classDef s_active color:red,fill:darksalmon
+  classDef s_previous color:blue,fill:azure
+  
+  state "idle" as idle
+  Class idle s_default
+  state "intake" as intake
+  Class intake s_default
+  state "charter_review" as charter_review
+  Class charter_review s_default
+  state "scoping" as scoping
+  Class scoping s_default
+  state "feature_pipeline" as feature_pipeline
+  Class feature_pipeline s_default
+  state feature_pipeline {
+    [*] --> feature_pipeline/pending
+    state "pending" as feature_pipeline/pending
+    state "designing" as feature_pipeline/designing
+    state "brief_review" as feature_pipeline/brief_review
+    state "building" as feature_pipeline/building
+    state "verifying" as feature_pipeline/verifying
+    state "security" as feature_pipeline/security
+    state "blocked_retry" as feature_pipeline/blocked_retry
+    state "live" as feature_pipeline/live
+  }
+  state "done" as done
+  Class done s_default
+  
+  idle --> intake: start_intake
+  intake --> charter_review: draft_ready [intake_artifacts_ready]
+  charter_review --> scoping: charter_signed [charter_is_signed]
+  scoping --> feature_pipeline: backlog_ready [backlog_has_features]
+  feature_pipeline/pending --> feature_pipeline/designing: start_design [has_active_feature]
+  feature_pipeline/designing --> feature_pipeline/brief_review: brief_ready [brief_exists]
+  feature_pipeline/brief_review --> feature_pipeline/building: brief_signed [brief_is_signed]
+  feature_pipeline/building --> feature_pipeline/verifying: build_complete [plan_complete & build_logs_ok]
+  feature_pipeline/verifying --> feature_pipeline/security: tests_pass [tests_passed]
+  feature_pipeline/verifying --> feature_pipeline/blocked_retry: tests_fail [!tests_passed]
+  feature_pipeline/blocked_retry --> feature_pipeline/building: retry_build
+  feature_pipeline/security --> feature_pipeline/live: security_pass [security_passed]
+  feature_pipeline/security --> feature_pipeline/blocked_retry: security_fail [!security_passed]
+  feature_pipeline/live --> feature_pipeline/pending: next_feature [has_pending_features]
+  feature_pipeline/live --> done: all_done [all_features_live]
+  [*] --> feature_pipeline/building

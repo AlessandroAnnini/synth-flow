@@ -1,0 +1,38 @@
+# Ordered feature backlog — produced by intake, signed with the charter.
+version: 1
+features:
+  - id: scaffold-app
+    name: App scaffold and product shell
+    intent: Vite + React + TS + Tailwind + shadcn + React Flow shell under app/ with ADR test/lint commands green
+    depends_on: []
+    status: pending
+
+  - id: graph-store
+    name: Patch graph store
+    intent: Zustand store for nodes/edges with connection validation and localStorage persist (synth-storage)
+    depends_on: [scaffold-app]
+    status: pending
+
+  - id: audio-engine
+    name: Tone.js audio engine bridge
+    intent: Engine init on user gesture, node factory, connection manager, dispose on delete, sync from store
+    depends_on: [graph-store]
+    status: pending
+
+  - id: modules-core
+    name: Core modules VCO VCF VCA ENV
+    intent: Custom React Flow nodes + Tone mapping + knobs; classic osc→filter→amp with ENV modulation handles
+    depends_on: [audio-engine]
+    status: pending
+
+  - id: transport-ui
+    name: Transport and patch chrome
+    intent: Sidebar palette DnD, play/stop, test tone fallback, audio-ready state, cable edge styling
+    depends_on: [modules-core]
+    status: pending
+
+  - id: viz-defaults
+    name: Waveform/filter viz and starter patch
+    intent: Mafs (or lean viz) for waveform/filter displays; default starter patch that sounds on first play
+    depends_on: [transport-ui]
+    status: pending
