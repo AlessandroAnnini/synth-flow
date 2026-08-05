@@ -25,7 +25,7 @@ Agents need a single declared stack so build/verify/security do not invent frame
 | Secrets scan | gitleaks if installed, else no-op | `$SECURITY_SECRETS_CMD` |
 | SCA (dependencies) | `pnpm audit` / npm audit | `$SECURITY_SCA_CMD` |
 | SAST | `pnpm exec tsc -b --pretty false` | `$SECURITY_SAST_CMD` |
-| Lint / format | ESLint (+ optional Prettier) | `cd app && pnpm lint` |
+| Lint / format | oxlint (Vite template default) | `cd app && pnpm lint` |
 
 ```bash
 export UNIT_TEST_CMD='bash -lc "cd app && pnpm test -- --run"'

@@ -1,5 +1,5 @@
 version: 1
-program_state: feature_pipeline/building
+program_state: feature_pipeline/security
 active_feature: scaffold-app
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
@@ -16,15 +16,16 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:scaffold-app:1
+  doing: verify:scaffold-app:judge
   waiting_on_human: null
-  resume_point: build scaffold-app step 1
+  resume_point: verify scaffold-app judge
   stagnation: null
   blocked_action: null
   fail_streak: 0
+  intent: verify
 features:
 - feature_id: scaffold-app
-  status: building
+  status: security
   name: App scaffold and product shell
   blocked_action: ''
   fail_streak: 0
@@ -52,9 +53,9 @@ pipeline_counts:
   pending: 5
   designing: 0
   brief_review: 0
-  building: 1
+  building: 0
   verifying: 0
-  security: 0
+  security: 1
   blocked: 0
   blocked-retry: 0
   live: 0
