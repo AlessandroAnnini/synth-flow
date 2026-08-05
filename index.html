@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Synth Flow</title>
+    <script>
+      (function () {
+        try {
+          var pref = 'system'
+          var raw = localStorage.getItem('synth-theme')
+          if (raw) {
+            var parsed = JSON.parse(raw)
+            var p = parsed && parsed.state && parsed.state.preference
+            if (
+              p === 'light' ||
+              p === 'dark' ||
+              p === 'synthwave' ||
+              p === 'system'
+            ) {
+              pref = p
+            }
+          }
+          var resolved =
+            pref === 'system'
+              ? window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+              : pref
+          var root = document.documentElement
+          root.dataset.theme = resolved
+          root.style.colorScheme = resolved === 'light' ? 'light' : 'dark'
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
