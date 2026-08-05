@@ -1,6 +1,6 @@
 # Judge Report: transport-ui
 
-**Verdict:** fail
+**Verdict:** stale
 **Feature id:** transport-ui
 **Date:** 2026-08-05
 **App fingerprint:** missing

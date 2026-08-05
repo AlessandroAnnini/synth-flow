@@ -1,6 +1,6 @@
 # Security Report: transport-ui
 
-**Status:** pass  
+**Status:** stale  
 **Feature id:** transport-ui  
 **Date:** 2026-08-05  
 **App fingerprint:** 

@@ -45,6 +45,7 @@ features:
   name: Core modules VCO VCF VCA ENV
   blocked_action: ''
   fail_streak: 0
+  git_shipped: true
 - feature_id: transport-ui
   status: building
   name: Transport and patch chrome
