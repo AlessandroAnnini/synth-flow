@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:viz-defaults:4
+  doing: build:viz-defaults:5
   waiting_on_human: null
-  resume_point: build viz-defaults step 4
+  resume_point: build viz-defaults step 5
   stagnation: null
   blocked_action: null
   fail_streak: 0
