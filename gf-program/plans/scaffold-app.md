@@ -41,16 +41,17 @@ Inputs: brief acceptance criteria.
 Verification: tests exist and fail for "not implemented"; then
 `complete-build-step.py --feature-id scaffold-app --step 2` exit 0.
 
-- [ ] 2.1 One Vitest test per acceptance criterion ID (AC1–AC5), initially failing where product shell missing
-- [ ] 2.2 Test command from ADR-0005 documented in session log
+- [x] 2.1 One Vitest test per acceptance criterion ID (AC1–AC5), initially failing where product shell missing
+- [x] 2.2 Test command from ADR-0005 documented in session log (`cd app && pnpm test -- --run`)
 
 ### Step 3 — Core tooling
 
 Verification: ADR-0005 unit paths implemented for this step; then
 `complete-build-step.py --feature-id scaffold-app --step 3` exit 0.
 
-- [ ] 3.1 Vitest + Testing Library configured; ESLint configured for React/TS
+- [ ] 3.1 Vitest + Testing Library configured; oxlint configured for React/TS
 - [ ] 3.2 shadcn init (Tailwind v4) + add button, card
+
 
 ### Step 4 — UI shell
 
