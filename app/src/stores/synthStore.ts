@@ -19,6 +19,7 @@ export type SynthStore = {
   onConnect: (connection: Connection) => void
   addNode: (type: ModuleType, position: { x: number; y: number }) => string
   removeNode: (id: string) => void
+  updateNodeData: (id: string, data: Partial<SynthNodeData>) => void
 }
 
 const defaultData = (type: ModuleType): SynthNodeData => {
@@ -103,7 +104,14 @@ export const useSynthStore = create<SynthStore>()(
           nodes: get().nodes.filter((n) => n.id !== id),
           edges: get().edges.filter((e) => e.source !== id && e.target !== id),
         }),
+      updateNodeData: (id, data) =>
+        set({
+          nodes: get().nodes.map((n) =>
+            n.id === id ? { ...n, data: { ...n.data, ...data } as SynthNodeData } : n,
+          ),
+        }),
     }),
+
     {
       name: STORAGE_KEY,
       storage: createJSONStorage(() => localStorage),

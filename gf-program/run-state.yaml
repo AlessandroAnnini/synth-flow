@@ -1,12 +1,12 @@
 version: 1
-program_state: feature_pipeline/building
-active_feature: graph-store
+program_state: feature_pipeline/designing
+active_feature: audio-engine
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
   initial: 12
-  remaining: 12
+  remaining: 11
 git:
   root: .
   main_branch: main
@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:graph-store:2
+  doing: design:audio-engine
   waiting_on_human: null
-  resume_point: build graph-store step 2
+  resume_point: design audio-engine brief
   stagnation: null
   blocked_action: null
   fail_streak: 0
@@ -31,12 +31,12 @@ features:
   fail_streak: 0
   git_shipped: true
 - feature_id: graph-store
-  status: building
+  status: live
   name: Patch graph store
   blocked_action: ''
   fail_streak: 0
 - feature_id: audio-engine
-  status: pending
+  status: designing
   name: Tone.js audio engine bridge
   blocked_action: ''
 - feature_id: modules-core
@@ -52,14 +52,14 @@ features:
   name: Waveform/filter viz and starter patch
   blocked_action: ''
 pipeline_counts:
-  pending: 4
-  designing: 0
+  pending: 3
+  designing: 1
   brief_review: 0
-  building: 1
+  building: 0
   verifying: 0
   security: 0
   blocked: 0
   blocked-retry: 0
-  live: 1
+  live: 2
 blocked: []
 recent_activity: []

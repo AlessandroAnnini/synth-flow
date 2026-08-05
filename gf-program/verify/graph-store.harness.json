@@ -1,0 +1,20 @@
+{
+  "feature_id": "graph-store",
+  "exit_code": 0,
+  "commands": [
+    {
+      "name": "UNIT_TEST_CMD",
+      "command": "bash -lc \"cd /home/alan/Projects/synth/app && pnpm test\"",
+      "exit_code": 0
+    },
+    {
+      "name": "E2E_TEST_CMD",
+      "command": "bash -lc \"cd /home/alan/Projects/synth/app && pnpm test\"",
+      "exit_code": 0
+    }
+  ],
+  "app_fingerprint": "3bfa791527b4f6a3e62a327699357e90bbbcd04997f1c94e5f0d4ad13f02665b",
+  "commands_fingerprint": "e2881f1ee8bc71fc88b9a81d8a811e3b61377eb1be39ecd8f638c6efca09d55e",
+  "timestamp": "2026-08-05T10:58:00.578558+00:00",
+  "tmpdir": "/tmp/gf-adr-graph-store"
+}
