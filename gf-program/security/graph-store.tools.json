@@ -1,0 +1,25 @@
+{
+  "feature_id": "graph-store",
+  "exit_code": 0,
+  "commands": [
+    {
+      "name": "SECURITY_SECRETS_CMD",
+      "command": "bash -lc \"command -v gitleaks >/dev/null && gitleaks detect --source /home/alan/Projects/synth/app --no-git || true\"",
+      "exit_code": 0
+    },
+    {
+      "name": "SECURITY_SCA_CMD",
+      "command": "bash -lc \"cd /home/alan/Projects/synth/app && (pnpm audit --prod || true)\"",
+      "exit_code": 0
+    },
+    {
+      "name": "SECURITY_SAST_CMD",
+      "command": "bash -lc \"cd /home/alan/Projects/synth/app && pnpm exec tsc -b --pretty false\"",
+      "exit_code": 0
+    }
+  ],
+  "app_fingerprint": "3bfa791527b4f6a3e62a327699357e90bbbcd04997f1c94e5f0d4ad13f02665b",
+  "commands_fingerprint": "f2f7a0d759d8d9dd8b0203763f85c337336ad73fc8914c3b0b012366402f9214",
+  "timestamp": "2026-08-05T10:58:05.154045+00:00",
+  "tmpdir": "/tmp/gf-sec-graph-store"
+}

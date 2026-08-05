@@ -48,4 +48,4 @@ stateDiagram-v2
   feature_pipeline/security --> feature_pipeline/blocked_retry: security_fail [!security_passed]
   feature_pipeline/live --> feature_pipeline/pending: next_feature [has_pending_features]
   feature_pipeline/live --> done: all_done [all_features_live]
-  [*] --> feature_pipeline/building
+  [*] --> feature_pipeline/security

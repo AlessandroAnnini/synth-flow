@@ -1,8 +1,23 @@
+import { useEffect } from 'react'
 import { AudioWaveform } from 'lucide-react'
-import { Button } from '@/components/ui/button'
-import { Card } from '@/components/ui/card'
+import { PatchCanvas } from '@/components/PatchCanvas'
+import { Sidebar } from '@/components/Sidebar'
+import { Transport } from '@/components/Transport'
+import { useAudioEngine } from '@/hooks/useAudioEngine'
+import { createStarterPatch } from '@/lib/starterPatch'
+import { useSynthStore } from '@/stores/synthStore'
 
 function App() {
+  const { ready, playing, togglePlay, triggerEnvelope } = useAudioEngine()
+
+  useEffect(() => {
+    const state = useSynthStore.getState()
+    if (state.nodes.length === 0) {
+      const patch = createStarterPatch()
+      useSynthStore.setState({ nodes: patch.nodes, edges: patch.edges })
+    }
+  }, [])
+
   return (
     <div className="dark flex min-h-[100dvh] flex-col bg-zinc-950 text-zinc-100">
       <header className="flex h-14 shrink-0 items-center justify-between border-b border-zinc-800 px-4">
@@ -10,23 +25,19 @@ function App() {
           <AudioWaveform className="size-5 text-emerald-400" aria-hidden />
           <h1 className="text-sm font-semibold tracking-tight">Synth Flow</h1>
         </div>
-        <Button type="button" variant="secondary" size="sm" disabled>
-          Audio idle
-        </Button>
+        <span className="text-xs text-zinc-500">
+          {ready ? 'Audio ready' : 'Audio idle'}
+        </span>
       </header>
 
-      <main className="flex min-h-0 flex-1">
-        <Card
-          data-testid="patch-canvas"
-          className="m-0 flex flex-1 flex-col rounded-none border-0 bg-zinc-900/80 shadow-none"
-        >
-          <div className="flex flex-1 items-center justify-center border border-dashed border-zinc-700/80 m-3 rounded-lg">
-            <p className="max-w-sm px-4 text-center text-sm text-zinc-500">
-              Patch canvas placeholder. Modules and cables arrive in later features.
-            </p>
-          </div>
-        </Card>
-      </main>
+      <div className="flex min-h-0 flex-1">
+        <Sidebar />
+        <main className="flex min-h-0 flex-1">
+          <PatchCanvas onTriggerEnv={(id) => void triggerEnvelope(id)} />
+        </main>
+      </div>
+
+      <Transport playing={playing} ready={ready} onToggle={() => void togglePlay()} />
     </div>
   )
 }
