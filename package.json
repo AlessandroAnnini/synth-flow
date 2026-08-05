@@ -2,6 +2,8 @@
   "name": "synth-flow",
   "private": true,
   "version": "0.1.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alessandro Filippo Annini <https://alessandroannini.com>",
   "type": "module",
   "scripts": {
     "dev": "vite",

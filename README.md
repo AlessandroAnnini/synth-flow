@@ -1,16 +1,29 @@
 # Synth Flow
 
-Browser modular subtractive synthesizer: patch modules on a React Flow canvas and hear Tone.js audio.
+**A browser modular subtractive synthesizer** — drag modules onto a canvas, patch neon cables, and play with Tone.js audio. Themes include **Synthwave ’84**.
 
-## Stack
+![Synth Flow in Synthwave ’84 — VCO into VCF, Scope, VCA, and Out, with ENV modulating filter and amp](docs/images/synthwave-patch.png)
 
-- React + TypeScript (Vite)
-- Tailwind CSS v4 + shadcn/ui (Lucide)
-- `@xyflow/react` patch graph
-- Zustand persist (`synth-storage`, v2) + MIDI map (`synth-midi-map`)
-- Tone.js audio engine
+<p align="center"><em>Patch · modulate · play — no install beyond the browser</em></p>
 
-## Commands
+---
+
+## Features
+
+- **Node-based patching** — VCO, Noise, Mix, VCF, VCA, ENV, LFO, Att, Scope, Out on a React Flow canvas
+- **Live audio** — Tone.js engine; **Play** / `P` to start, **Trig** for one-shot envelopes
+- **Modulation** — green audio cables, amber CV; ENV / LFO / Att into cutoff, amp, pitch
+- **Computer keyboard** — Ableton-style keys (`A W S E D F T G Y H U J K`, `Z`/`X` octave)
+- **USB MIDI** — notes + dual-port roles (**Keys** / **Knobs**) with **MIDI Learn** on every slider
+- **Visual feedback** — filter response curves, ENV shapes, FFT Scope
+- **Themes** — System · Light · Dark · **Synthwave ’84**
+- **Demos** — MIDI keyboard, classic piano, 80s keys, noise hit, two-osc mix
+- **Arrange & fit** — dagre left→right tidy, zoom, fit view
+- **Persistence** — auto-save to `localStorage`; Export / Import full patch JSON (v2, incl. MIDI maps)
+
+---
+
+## Quick start
 
 ```bash
 npm install
@@ -20,65 +33,70 @@ npm run lint
 npm run build
 ```
 
+1. Drag modules from the left palette (a starter patch loads on first visit).
+2. Wire **audio** out → in, and **CV** out → colored mod ports.
+3. Hit **Play**, then play notes on the computer keyboard or a MIDI controller.
+4. Hold keys for sustain when ENV → VCA amp is patched.
+
+---
+
 ## Modules
 
 | Module | Role |
 |--------|------|
-| VCO | Audio source (wave, pitch, level, tune, pan); violet = frequency CV |
-| NOISE | Noise source (white / pink / brown, level; type gains matched) |
-| MIX | 2-channel mixer (A / B gains + master level); patch into **in A** / **in B** |
-| VCF | Filter (type, cutoff, res, mix); amber = cutoff CV; **Curve** = dry/wet/mix response (animates with LFO→cutoff) |
-| VCA | Amp / mute; sky = amplitude CV (ENV) |
-| ENV | DAHDSR envelope → mod inputs; Delay/Hold/…; Trigger; **Curve** |
-| LFO | Control LFO (rate, min/max Hz) → mod inputs |
-| ATT | Attenuverter (−1…+1 depth); CV in → CV out (scale/invert LFO/ENV) |
-| SCOPE | Passthrough FFT probe; FFT size / Freeze / Log·Lin; resize when selected (axis labels when large) |
-| OUT | Master to speakers (required for sound) |
+| **VCO** | Oscillator (wave, pitch, level, tune, pan); violet = frequency CV |
+| **NOISE** | White / pink / brown noise |
+| **MIX** | 2-channel mixer → **in A** / **in B** |
+| **VCF** | Filter + optional response curve; amber = cutoff CV |
+| **VCA** | Amp / mute; sky = amplitude CV |
+| **ENV** | DAHDSR → mod inputs; Trigger; curve |
+| **LFO** | Rate + min/max → mod inputs |
+| **ATT** | Attenuverter (−1…+1) — scale / invert CV |
+| **SCOPE** | Passthrough FFT probe |
+| **OUT** | Master to speakers *(required for sound)* |
 
-Green cables = audio. Amber cables = modulation.
+**Green** cables = audio · **Amber** cables = modulation.
 
-## Usage
+---
 
-1. Drag modules from the left palette (starter patch loads automatically).
-2. Wire **audio** out → audio in, and **CV** out → colored mod ports.
-3. **Play** / **P** starts the audio engine.
-4. Play notes:
-   - **Computer keyboard** (Ableton-style): `A W S E D F T G Y H U J K` · `Z`/`X` octave
-   - **USB MIDI keyboard**: **Enable MIDI**, set **Keys** port, play
-5. Hold keys for sustain when ENV→VCA amp is patched. **Trig** is a one-shot envelope.
-6. The patch **auto-saves** to `localStorage` (`synth-storage`) between sessions. **Export / Import** JSON is a full snapshot: modules (params, positions, sizes), cables, and MIDI Learn maps + port roles (`version: 2`; older `version: 1` files still import).
-7. Canvas controls (bottom-left): zoom, fit view, and **Arrange** (dagre left→right tidy of modules).
-8. Header theme buttons: System / Light / Dark / Synthwave. Transport **Demos…** loads teaching patches (MIDI keyboard, classic piano, 80s keys, noise hit, two-osc mix).
-9. **Clear MIDI** removes all MIDI Learn mappings at once (maps live in `synth-midi-map`).
+## MIDI Learn
 
-### Dual MIDI + MIDI Learn (knobs)
+1. **Enable MIDI** (HTTPS / `localhost`).
+2. Choose **Keys** (notes) and **Knobs** (CC) — or one device for both.
+3. On a slider, click the cable icon → **MIDI Learn** → move a knob.
+4. Click again to clear one mapping; **Clear MIDI** clears all; **Esc** cancels.
 
-You can use **two controllers**: one for notes, one for module knobs (or one device for both).
+Absolute CC `0–127` only. CC updates Tone immediately (~18 ms ramps on continuous params); UI + persist are coalesced for smooth multi-knob control.
 
-1. Click **Enable MIDI** (HTTPS / `localhost`; permission prompt; `sysex` off).
-2. Choose **Keys** = keyboard port, **Knobs** = control-surface port.
-   - One device only: both roles default to that port (notes + CC).
-3. On any slider, click the small **cable** icon → **MIDI Learn** (amber pulse).
-4. Move a knob on the **Knobs** port → binding saved.
-5. Click a mapped icon again to clear that link; **Clear MIDI** clears all mappings; **Esc** cancels learn.
-6. Learn icons appear only while MIDI is enabled.
-7. Mappings persist in `localStorage` (`synth-midi-map`), separate from the patch.
+---
 
-Absolute CC `0–127` only (no relative encoders in this release).
+## Stack
 
-Mapped CCs update Tone immediately (short ~18ms ramps on continuous params to reduce zipper noise; modulated cutoff/amp and note pitch stay hard-set). Slider UI and patch `localStorage` writes are coalesced (animation frame / ~1s debounce) so multi-knob control stays usable. Graph rewiring runs only when modules or cables change, not on every param tick.
+| Layer | Tech |
+|-------|------|
+| UI | React 19 · TypeScript · Vite · Tailwind v4 · shadcn/ui |
+| Graph | `@xyflow/react` |
+| Audio | Tone.js |
+| State | Zustand (`synth-storage` v2, `synth-midi-map`) |
 
-## Layout
+---
 
-- `src/stores/synthStore.ts` — graph state + debounced persist + connection rules
-- `src/stores/midiMapStore.ts` — port roles + CC → param bindings
-- `src/lib/webMidi.ts` — port-aware notes + CC
-- `src/lib/midiCcMap.ts` — scale / learn helpers
-- `src/lib/audioEngine.ts` — Tone lifecycle, `setParam`, topology-aware sync
-- `src/lib/paramUiCoalesce.ts` — rAF coalesce for MIDI → UI
-- `src/lib/filterResponse.ts` — theoretical biquad magnitude (VCF Curve)
-- `src/components/viz/FrequencyPlot.tsx` — shared canvas plot
-- `src/components/nodes/` — module UIs (Learn on `ParamRow`)
-- `src/components/PatchCanvas.tsx` — React Flow canvas
-- `src/lib/layoutPatch.ts` — dagre L→R arrange
-- `src/components/CanvasControls.tsx` — zoom / fit / arrange
+## Project layout
+
+| Path | Responsibility |
+|------|----------------|
+| `src/stores/synthStore.ts` | Graph + persist + connection rules |
+| `src/stores/midiMapStore.ts` | Port roles + CC → param |
+| `src/lib/audioEngine.ts` | Tone lifecycle, `setParam`, topology sync |
+| `src/lib/webMidi.ts` / `midiCcMap.ts` | MIDI I/O + learn helpers |
+| `src/lib/layoutPatch.ts` | Dagre arrange |
+| `src/components/PatchCanvas.tsx` | React Flow canvas |
+| `src/components/nodes/` | Module UIs |
+
+---
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE) — © 2026 [Alessandro Filippo Annini](https://alessandroannini.com).
+
+Personal, educational, and other **noncommercial** use is allowed. **Commercial use is not permitted** without a separate license from the author.

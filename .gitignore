@@ -40,6 +40,9 @@ Thumbs.db
 skills-lock.json
 AGENTS.md
 
+# Local tooling scripts (not part of the published app)
+scripts/
+
 # Misc local leftovers
 .venv/
 venv/
