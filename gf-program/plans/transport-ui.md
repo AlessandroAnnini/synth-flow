@@ -30,5 +30,5 @@
 
 ### Step 5 — Polish
 
-- [ ] 5.1 README updated
-- [ ] 5.2 `pnpm build` succeeds
+- [x] 5.1 README updated
+- [x] 5.2 `pnpm build` succeeds
