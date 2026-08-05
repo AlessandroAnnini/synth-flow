@@ -1,12 +1,12 @@
 version: 1
-program_state: feature_pipeline/security
+program_state: done
 active_feature: transport-ui
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
-  initial: 20
-  remaining: 19
+  initial: 4
+  remaining: 4
 git:
   root: .
   main_branch: main
@@ -22,7 +22,7 @@ now:
   stagnation: null
   blocked_action: null
   fail_streak: 0
-  intent: verify
+  intent: null
 features:
 - feature_id: scaffold-app
   status: live
@@ -47,10 +47,11 @@ features:
   fail_streak: 0
   git_shipped: true
 - feature_id: transport-ui
-  status: security
+  status: live
   name: Transport and patch chrome
   blocked_action: ''
   fail_streak: 0
+  git_shipped: true
 - feature_id: viz-defaults
   status: live
   name: Waveform/filter viz and starter patch
@@ -63,9 +64,9 @@ pipeline_counts:
   brief_review: 0
   building: 0
   verifying: 0
-  security: 1
+  security: 0
   blocked: 0
   blocked-retry: 0
-  live: 5
+  live: 6
 blocked: []
 recent_activity: []

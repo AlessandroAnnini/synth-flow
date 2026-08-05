@@ -31,7 +31,7 @@ stateDiagram-v2
     state "live" as feature_pipeline/live
   }
   state "done" as done
-  Class done s_default
+  Class done s_active
   
   idle --> intake: start_intake
   intake --> charter_review: draft_ready [intake_artifacts_ready]
@@ -48,4 +48,4 @@ stateDiagram-v2
   feature_pipeline/security --> feature_pipeline/blocked_retry: security_fail [!security_passed]
   feature_pipeline/live --> feature_pipeline/pending: next_feature [has_pending_features]
   feature_pipeline/live --> done: all_done [all_features_live]
-  [*] --> feature_pipeline/security
+  [*] --> done
