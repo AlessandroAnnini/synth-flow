@@ -4,13 +4,21 @@ import { fileURLToPath } from 'node:url'
 import { render, screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import App from '@/App'
+import { APP_VERSION, APP_VERSION_LABEL } from '@/lib/appVersion'
 
 const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
 describe('scaffold-app acceptance', () => {
-  it('AC1: app root renders Synth Flow', () => {
+  it('AC1: app root renders Synth Flow with version mark', () => {
     render(<App />)
     expect(screen.getByText(/Synth Flow/i)).toBeInTheDocument()
+    expect(screen.getByTitle(`Version ${APP_VERSION}`)).toHaveTextContent(
+      `v${APP_VERSION_LABEL}`,
+    )
+    const pkg = JSON.parse(readFileSync(path.join(appRoot, 'package.json'), 'utf8')) as {
+      version: string
+    }
+    expect(pkg.version).toBe(APP_VERSION)
   })
 
   it('AC2: package.json build script runs tsc -b', () => {

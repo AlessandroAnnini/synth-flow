@@ -1,6 +1,6 @@
 # Synth Flow
 
-**A browser modular subtractive synthesizer** — drag modules onto a canvas, patch neon cables, and play with Tone.js audio. Themes include **Synthwave ’84**.
+**v1.0** · Browser modular subtractive synthesizer. Patch modules on a canvas, play with Tone.js audio. Themes include **Synthwave ’84**.
 
 ![Synth Flow in Synthwave ’84 — VCO into VCF, Scope, VCA, and Out, with ENV modulating filter and amp](docs/images/synthwave-patch.png)
 

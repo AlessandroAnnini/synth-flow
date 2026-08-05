@@ -7,6 +7,7 @@ import { Transport } from '@/components/Transport'
 import { useAudioEngine } from '@/hooks/useAudioEngine'
 import { usePerformanceInput } from '@/hooks/usePerformanceInput'
 import { isTypingTarget } from '@/lib/computerKeyboard'
+import { APP_VERSION, APP_VERSION_LABEL } from '@/lib/appVersion'
 import { DEMO_PATCHES } from '@/lib/demoPatches'
 import { downloadPatch, parsePatch } from '@/lib/patchIo'
 import { createStarterPatch } from '@/lib/starterPatch'
@@ -79,9 +80,15 @@ function App() {
   return (
     <div className="flex min-h-[100dvh] flex-col bg-background text-foreground">
       <header className="flex h-14 shrink-0 items-center justify-between gap-3 border-b border-border px-4">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2.5">
           <AudioWaveform className="size-5 text-brand" aria-hidden />
           <h1 className="text-sm font-semibold tracking-tight">Synth Flow</h1>
+          <span
+            className="translate-y-px rounded-sm border border-brand/35 bg-brand/10 px-1.5 py-px font-mono text-[10px] font-medium leading-none tracking-wide text-brand"
+            title={`Version ${APP_VERSION}`}
+          >
+            v{APP_VERSION_LABEL}
+          </span>
         </div>
         <div className="flex min-w-0 items-center gap-3">
           <span className="hidden text-xs text-muted-foreground sm:inline">
