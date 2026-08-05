@@ -1,5 +1,5 @@
 version: 1
-program_state: feature_pipeline/designing
+program_state: feature_pipeline/building
 active_feature: transport-ui
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: design:transport-ui
+  doing: build:transport-ui:4
   waiting_on_human: null
-  resume_point: design transport-ui brief
+  resume_point: build transport-ui step 4
   stagnation: null
   blocked_action: null
   fail_streak: 0
@@ -47,7 +47,7 @@ features:
   fail_streak: 0
   git_shipped: true
 - feature_id: transport-ui
-  status: designing
+  status: building
   name: Transport and patch chrome
   blocked_action: ''
   fail_streak: 0
@@ -59,9 +59,9 @@ features:
   git_shipped: true
 pipeline_counts:
   pending: 0
-  designing: 1
+  designing: 0
   brief_review: 0
-  building: 0
+  building: 1
   verifying: 0
   security: 0
   blocked: 0
