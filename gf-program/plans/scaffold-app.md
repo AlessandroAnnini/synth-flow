@@ -49,8 +49,9 @@ Verification: tests exist and fail for "not implemented"; then
 Verification: ADR-0005 unit paths implemented for this step; then
 `complete-build-step.py --feature-id scaffold-app --step 3` exit 0.
 
-- [ ] 3.1 Vitest + Testing Library configured; oxlint configured for React/TS
-- [ ] 3.2 shadcn init (Tailwind v4) + add button, card
+- [x] 3.1 Vitest + Testing Library configured; oxlint configured for React/TS
+- [x] 3.2 shadcn init (Tailwind v4) + add button, card
+
 
 
 ### Step 4 — UI shell
