@@ -20,8 +20,8 @@
 
 ### Step 3 — Core
 
-- [ ] 3.1 Core implementation
-- [ ] 3.2 Integrations
+- [x] 3.1 Core implementation
+- [x] 3.2 Integrations
 
 ### Step 4 — UI surface
 

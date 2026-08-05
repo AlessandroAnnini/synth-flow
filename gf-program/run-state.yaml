@@ -1,5 +1,5 @@
 version: 1
-program_state: feature_pipeline/designing
+program_state: feature_pipeline/building
 active_feature: modules-core
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: design:modules-core
+  doing: build:modules-core:4
   waiting_on_human: null
-  resume_point: design modules-core brief
+  resume_point: build modules-core step 4
   stagnation: null
   blocked_action: null
   fail_streak: 0
@@ -41,7 +41,7 @@ features:
   blocked_action: ''
   fail_streak: 0
 - feature_id: modules-core
-  status: designing
+  status: building
   name: Core modules VCO VCF VCA ENV
   blocked_action: ''
   fail_streak: 0
@@ -58,9 +58,9 @@ features:
   git_shipped: true
 pipeline_counts:
   pending: 0
-  designing: 1
+  designing: 0
   brief_review: 0
-  building: 1
+  building: 2
   verifying: 0
   security: 0
   blocked: 0
