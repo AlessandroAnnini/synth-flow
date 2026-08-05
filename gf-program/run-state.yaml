@@ -6,7 +6,7 @@ app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
   initial: 20
-  remaining: 19
+  remaining: 20
 git:
   root: .
   main_branch: main
