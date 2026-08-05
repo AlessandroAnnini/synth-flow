@@ -1,6 +1,6 @@
 # Security Report: modules-core
 
-**Status:** pass  
+**Status:** stale  
 **Feature id:** modules-core  
 **Date:** 2026-08-05  
 **App fingerprint:** 

@@ -55,6 +55,7 @@ features:
   name: Waveform/filter viz and starter patch
   blocked_action: ''
   fail_streak: 0
+  git_shipped: true
 pipeline_counts:
   pending: 0
   designing: 0
