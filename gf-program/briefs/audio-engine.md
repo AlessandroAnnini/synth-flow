@@ -1,6 +1,6 @@
 # Feature Brief: audio-engine
 
-**Status:** draft  
+**Status:** signed  
 **Feature id:** audio-engine  
 **Depends on:** graph-store
 
@@ -42,6 +42,6 @@ The patch graph is silent. A Tone.js engine must create/dispose nodes, wire edge
 
 ## Sign-off
 
-- [ ] I approve this brief. Build may begin. Scope matches the charter.
+- [x] I approve this brief. Build may begin. Scope matches the charter.
 
 Signed: _______________  Date: _______________

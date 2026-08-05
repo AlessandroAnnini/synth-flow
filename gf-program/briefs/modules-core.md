@@ -1,6 +1,6 @@
 # Feature Brief: modules-core
 
-**Status:** draft  
+**Status:** signed  
 **Feature id:** modules-core  
 **Depends on:** previous backlog item
 
@@ -29,6 +29,6 @@ Deliver modules-core as specified in backlog and harness notebook.
 
 ## Sign-off
 
-- [ ] I approve this brief. Build may begin. Scope matches the charter.
+- [x] I approve this brief. Build may begin. Scope matches the charter.
 
 Signed: _______________  Date: _______________

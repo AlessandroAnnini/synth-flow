@@ -2,9 +2,9 @@
 
 ## Preconditions
 
-- [ ] Feature brief signed
-- [ ] ADR-0005 consulted
-- [ ] Branch: `feature/modules-core`
+- [x] Feature brief signed
+- [x] ADR-0005 consulted
+- [x] Branch: `feature/modules-core`
 
 ## Steps
 

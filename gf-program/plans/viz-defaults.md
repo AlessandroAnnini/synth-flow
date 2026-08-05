@@ -2,16 +2,16 @@
 
 ## Preconditions
 
-- [ ] Feature brief signed
-- [ ] ADR-0005 consulted
-- [ ] Branch: `feature/viz-defaults`
+- [x] Feature brief signed
+- [x] ADR-0005 consulted
+- [x] Branch: `feature/viz-defaults`
 
 ## Steps
 
 ### Step 1 — Scaffolding / schema
 
-- [ ] 1.1 Code for viz-defaults in app/
-- [ ] 1.2 Types/helpers as needed
+- [x] 1.1 Code for viz-defaults in app/
+- [x] 1.2 Types/helpers as needed
 
 ### Step 2 — Failing acceptance tests
 
