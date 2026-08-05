@@ -1,12 +1,12 @@
 version: 1
-program_state: feature_pipeline/designing
-active_feature: audio-engine
+program_state: feature_pipeline/security
+active_feature: viz-defaults
 brief_dir: /home/alan/Projects/synth/harness
 app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
-  initial: 12
-  remaining: 11
+  initial: 20
+  remaining: 19
 git:
   root: .
   main_branch: main
@@ -16,13 +16,13 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: design:audio-engine
+  doing: verify:viz-defaults:judge
   waiting_on_human: null
-  resume_point: design audio-engine brief
+  resume_point: verify viz-defaults judge
   stagnation: null
   blocked_action: null
   fail_streak: 0
-  intent: null
+  intent: verify
 features:
 - feature_id: scaffold-app
   status: live
@@ -36,30 +36,34 @@ features:
   blocked_action: ''
   fail_streak: 0
 - feature_id: audio-engine
-  status: designing
+  status: live
   name: Tone.js audio engine bridge
   blocked_action: ''
+  fail_streak: 0
 - feature_id: modules-core
-  status: pending
+  status: building
   name: Core modules VCO VCF VCA ENV
   blocked_action: ''
+  fail_streak: 0
 - feature_id: transport-ui
-  status: pending
+  status: building
   name: Transport and patch chrome
   blocked_action: ''
+  fail_streak: 0
 - feature_id: viz-defaults
-  status: pending
+  status: security
   name: Waveform/filter viz and starter patch
   blocked_action: ''
+  fail_streak: 0
 pipeline_counts:
-  pending: 3
-  designing: 1
+  pending: 0
+  designing: 0
   brief_review: 0
-  building: 0
+  building: 2
   verifying: 0
-  security: 0
+  security: 1
   blocked: 0
   blocked-retry: 0
-  live: 2
+  live: 3
 blocked: []
 recent_activity: []

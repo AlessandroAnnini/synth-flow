@@ -1,0 +1,25 @@
+{
+  "feature_id": "audio-engine",
+  "exit_code": 0,
+  "commands": [
+    {
+      "name": "SECURITY_SECRETS_CMD",
+      "command": "bash -lc \"command -v gitleaks >/dev/null && gitleaks detect --source /home/alan/Projects/synth/app --no-git || true\"",
+      "exit_code": 0
+    },
+    {
+      "name": "SECURITY_SCA_CMD",
+      "command": "bash -lc \"cd /home/alan/Projects/synth/app && (pnpm audit --prod || true)\"",
+      "exit_code": 0
+    },
+    {
+      "name": "SECURITY_SAST_CMD",
+      "command": "bash -lc \"cd /home/alan/Projects/synth/app && pnpm exec tsc -b --pretty false\"",
+      "exit_code": 0
+    }
+  ],
+  "app_fingerprint": "f6e679f7eac6e485215591fecfb5710b5bc8cdd015dc0c3e44fc2f77af2f032c",
+  "commands_fingerprint": "f2f7a0d759d8d9dd8b0203763f85c337336ad73fc8914c3b0b012366402f9214",
+  "timestamp": "2026-08-05T11:01:20.809081+00:00",
+  "tmpdir": "/tmp/gf-sec-audio-engine"
+}

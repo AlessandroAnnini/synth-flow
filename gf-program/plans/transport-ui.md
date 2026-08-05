@@ -2,9 +2,9 @@
 
 ## Preconditions
 
-- [ ] Feature brief signed
-- [ ] ADR-0005 consulted
-- [ ] Branch: `feature/transport-ui`
+- [x] Feature brief signed
+- [x] ADR-0005 consulted
+- [x] Branch: `feature/transport-ui`
 
 ## Steps
 

@@ -1,6 +1,6 @@
 # Feature Brief: viz-defaults
 
-**Status:** draft  
+**Status:** signed  
 **Feature id:** viz-defaults  
 **Depends on:** previous backlog item
 
@@ -29,6 +29,6 @@ Deliver viz-defaults as specified in backlog and harness notebook.
 
 ## Sign-off
 
-- [ ] I approve this brief. Build may begin. Scope matches the charter.
+- [x] I approve this brief. Build may begin. Scope matches the charter.
 
 Signed: _______________  Date: _______________
