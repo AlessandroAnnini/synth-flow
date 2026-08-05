@@ -1,4 +1,5 @@
 feature_id: transport-ui
-tests_passed: false
-app_fingerprint: null
-stale: true
+tests_passed: true
+app_fingerprint: f6e679f7eac6e485215591fecfb5710b5bc8cdd015dc0c3e44fc2f77af2f032c
+timestamp: '2026-08-05T11:04:59.619899+00:00'
+stale: false
