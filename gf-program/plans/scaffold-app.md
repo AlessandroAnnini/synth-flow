@@ -59,8 +59,9 @@ Verification: ADR-0005 unit paths implemented for this step; then
 Verification: smoke tests for primary shell; then
 `complete-build-step.py --feature-id scaffold-app --step 4` exit 0.
 
-- [ ] 4.1 Synth Flow shell: title + full-viewport canvas placeholder
-- [ ] 4.2 All AC1–AC5 tests pass; `tsc -b` and lint clean
+- [x] 4.1 Synth Flow shell: title + full-viewport canvas placeholder
+- [x] 4.2 All AC1–AC5 tests pass; `tsc -b` and lint clean
+
 
 ### Step 5 — Polish / docs
 
