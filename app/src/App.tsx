@@ -1,6 +1,6 @@
 import { AudioWaveform } from 'lucide-react'
+import { PatchCanvas } from '@/components/PatchCanvas'
 import { Button } from '@/components/ui/button'
-import { Card } from '@/components/ui/card'
 
 function App() {
   return (
@@ -16,16 +16,7 @@ function App() {
       </header>
 
       <main className="flex min-h-0 flex-1">
-        <Card
-          data-testid="patch-canvas"
-          className="m-0 flex flex-1 flex-col rounded-none border-0 bg-zinc-900/80 shadow-none"
-        >
-          <div className="flex flex-1 items-center justify-center border border-dashed border-zinc-700/80 m-3 rounded-lg">
-            <p className="max-w-sm px-4 text-center text-sm text-zinc-500">
-              Patch canvas placeholder. Modules and cables arrive in later features.
-            </p>
-          </div>
-        </Card>
+        <PatchCanvas />
       </main>
     </div>
   )

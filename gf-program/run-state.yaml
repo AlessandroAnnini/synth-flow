@@ -6,7 +6,7 @@ app_dir: /home/alan/Projects/synth/app
 last_updated: '2026-08-05'
 loop:
   initial: 12
-  remaining: 11
+  remaining: 12
 git:
   root: .
   main_branch: main
@@ -16,9 +16,9 @@ git:
   auto_commit_steps: true
   auto_ship: true
 now:
-  doing: build:graph-store:1
+  doing: build:graph-store:2
   waiting_on_human: null
-  resume_point: build graph-store step 1
+  resume_point: build graph-store step 2
   stagnation: null
   blocked_action: null
   fail_streak: 0

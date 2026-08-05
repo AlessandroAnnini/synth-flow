@@ -27,3 +27,8 @@ pnpm preview
 - `src/App.tsx` — product shell (title + patch canvas placeholder)
 - `src/components/ui/` — shadcn primitives
 - `src/acceptance/` — feature acceptance tests
+
+## Patch store
+
+Zustand store at `src/stores/synthStore.ts` persists `nodes` + `edges` to
+`localStorage` key `synth-storage`. React Flow canvas: `src/components/PatchCanvas.tsx`.

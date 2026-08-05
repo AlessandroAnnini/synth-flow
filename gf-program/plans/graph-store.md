@@ -25,23 +25,23 @@ Verification: `complete-build-step.py --feature-id graph-store --step 1` exit 0.
 
 ### Step 2 — Failing acceptance tests
 
-- [ ] 2.1 Store tests for AC1–AC5 (fail until implemented)
-- [ ] 2.2 ADR test command documented
+- [x] 2.1 Store tests for AC1–AC5 (fail until implemented)
+- [x] 2.2 ADR test command documented
 
 ### Step 3 — Core store
 
-- [ ] 3.1 Connection validation (no self-loops, no duplicate edges)
-- [ ] 3.2 Persist middleware to `synth-storage`
+- [x] 3.1 Connection validation (no self-loops, no duplicate edges)
+- [x] 3.2 Persist middleware to `synth-storage`
 
 ### Step 4 — UI surface
 
-- [ ] 4.1 Controlled React Flow bound to store on patch canvas
-- [ ] 4.2 All store tests pass; lint/tsc clean
+- [x] 4.1 Controlled React Flow bound to store on patch canvas
+- [x] 4.2 All store tests pass; lint/tsc clean
 
 ### Step 5 — Polish
 
-- [ ] 5.1 Update app README with store notes
-- [ ] 5.2 `pnpm build` succeeds
+- [x] 5.1 Update app README with store notes
+- [x] 5.2 `pnpm build` succeeds
 
 ---
 
